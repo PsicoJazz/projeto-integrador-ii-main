@@ -1,0 +1,9 @@
+transporte_seguro/
+__pycache__/
+.env
+bibliotecas_utilizadas.txt
+teste.html
+teste.py
+teste_card.html
+modelo.html
+app_velho.py
